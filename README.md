@@ -1,5 +1,7 @@
 # radar-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-radardexhq-radar-mcp-99fa9026/badge.svg)](https://www.tensorblock.co/mcp/servers/github-radardexhq-radar-mcp-99fa9026)
+
 Client setup and protocol reference for the Radar MCP server, the read-only tool interface of [Radar](https://radarscreener.xyz), a multi-chain DEX screener covering 62 chains.
 
 | | |
